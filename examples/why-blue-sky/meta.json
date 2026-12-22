@@ -1,0 +1,12 @@
+{
+  "topic": "چرا آسمان آبی است؟",
+  "style": "explainer",
+  "aspect": "9:16",
+  "voice": {
+    "provider": "piper",
+    "name": "fa_IR-amir-medium",
+    "rate": 1.0
+  },
+  "fps": 30,
+  "concurrency": 2
+}

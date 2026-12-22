@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sarnakh"
+version = "0.1.0"
+description = "Topic in, Persian narrated motion-graphic video out"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+authors = [{ name = "sarnakh contributors" }]
+dependencies = [
+    "playwright>=1.66,<2",
+    "piper-tts>=1.9.2,<2",
+    "pydantic>=2.14,<3",
+    "PyYAML>=6.0.5,<7",
+    "platformdirs>=4.16,<5",
+    "numpy>=2.0",
+]
+
+[project.scripts]
+sarnakh = "sarnakh.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2,<10",
+    "ruff>=0.17,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sarnakh"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
